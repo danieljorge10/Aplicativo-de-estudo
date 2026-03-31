@@ -1,0 +1,57 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  text-align: center;
+}
+
+/* TOPO */
+header {
+  background: #4CAF50;
+  color: white;
+  padding: 40px;
+}
+
+header button {
+  padding: 10px 20px;
+  border: none;
+  background: white;
+  color: #4CAF50;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+/* IMAGEM */
+.imagem img {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+}
+
+/* SEÇÕES */
+section {
+  padding: 30px;
+}
+
+/* BENEFÍCIOS */
+.beneficios ul {
+  list-style: none;
+  padding: 0;
+}
+
+.beneficios li {
+  margin: 10px 0;
+}
+
+/* CTA */
+.cta {
+  background: #4CAF50;
+  color: white;
+}
+
+.cta button {
+  padding: 12px 25px;
+  border: none;
+  background: white;
+  color: #4CAF50;
+  cursor: pointer;
+}
